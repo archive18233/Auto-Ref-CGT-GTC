@@ -1,4 +1,10 @@
 # AutoRef
+
+
+# AUTO REF GOOGLE DRIVE ( GITHUB CANT HANDLE IT )
+
+https://drive.google.com/drive/folders/1ynk2_8QDD6OCn7vKqyV15wAFoVHFiPkz?usp=sharing
+
 ### Gorilla Tag Competitive Match Referee System
 
 AutoRef is a referee and match management system designed for Gorilla Tag competitive matches, tournaments and casting sessions.
